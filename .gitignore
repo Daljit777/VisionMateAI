@@ -129,5 +129,7 @@ models/*.pt
 logs/
 database/*.db
 database/*.db-journal
+database/*.db-shm
+database/*.db-wal
 assets/snapshots/*
 !assets/snapshots/.gitkeep
