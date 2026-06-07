@@ -4,7 +4,6 @@
 > VisionMate AI is a smart desktop application designed to help blind and visually impaired individuals navigate their surroundings safely. By converting live video from a webcam into real-time audio descriptions and spoken warnings, it acts as a virtual companion for everyday navigation.
 
 [![Python Version](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-lightgrey.svg)](#)
 [![UI Framework](https://img.shields.io/badge/UI-PySide6%20(Qt%206)-orange.svg)](#)
 
@@ -202,12 +201,6 @@ To bundle the application into a standalone Windows program that can be run on o
 ### 🐌 The application feed is laggy or slow
 *   **Cause:** The AI model is heavy for your computer's CPU.
 *   **Solution:** Open [config/settings.py](file:///d:/VisionMateAI/config/settings.py) and increase the `FRAME_SKIP` value to `3` or `4` (this processes every 3rd or 4th frame, saving CPU power). Alternatively, if you have an NVIDIA GPU, set `YOLO_DEVICE = "cuda"`.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for more details.
 
 ---
 *Built with ❤️ for accessibility — VisionMate AI v1.0.0*
